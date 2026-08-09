@@ -1,0 +1,6 @@
+{
+  "name": "IdeaVault",
+  "description": "An offline-first Apple-inspired app to capture, organize, improve, and execute ideas with ease.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
